@@ -1,0 +1,12 @@
+{
+  "versionCode": 4,
+  "versionName": "3.1",
+  "apk": "https://github.com/biladar/biladar-apps/releases/download/android-v3.1/biladar-android-3.1.apk",
+  "size": 10299825,
+  "sha256": "2115cac2a34e7b87119f001546ba3f103ad84b3bf3df9a56c0976bf395f07680",
+  "notes": [
+    "تسجيل الدخول بالبريد وكلمة السر جوه التطبيق.",
+    "بعد الدخول الكتب بتنزل كاملة وتتقرأ من غير نت.",
+    "اسم التطبيق بقى biladar."
+  ]
+}
