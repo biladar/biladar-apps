@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "3.2",
-  "apk": "https://github.com/biladar/biladar-apps/releases/download/android-v3.2/biladar-android-3.2.apk",
+  "versionCode": 6,
+  "versionName": "3.3",
+  "apk": "https://github.com/biladar/biladar-apps/releases/download/android-v3.3/biladar-android-3.3.apk",
   "size": 10299825,
-  "sha256": "b8d7c353cfc0c3566d02bb7b2fe15f3ca165e9f7646e18bcb506f743084084eb",
+  "sha256": "e66704e23659ba301f18f4e15bf77c9b4f7f5bba3cbda57af45c6a73a0f02f6a",
   "notes": [
     "زرار العين في خانة كلمة السر: يوريك اللي كتبته ويخفيه تاني.",
     "تسجيل الدخول بالإيميل وكلمة السر، والكتب كاملة بتنزل وتتقرأ من غير نت.",
