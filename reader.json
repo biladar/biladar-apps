@@ -1,12 +1,12 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apk": "https://github.com/biladar/biladar-apps/releases/download/reader-android-v1.0.0/biladar-reader-1.0.0.apk",
-  "size": 108639,
-  "sha256": "864db726fd702882ebaf7a81d2c997288b25844de69564f671060210eb0260fa",
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apk": "https://github.com/biladar/biladar-apps/releases/download/reader-android-v1.0.1/biladar-reader-1.0.1.apk",
+  "size": 112735,
+  "sha256": "56fd02ed4f75190a0baab2e652d52b12cc044cc1f1c41d93d0441c31b4bd415b",
   "notes": [
-    "الموقع في نافذته: الروايات والكتب واللعبة والنادي.",
-    "شاشة الحساب: صورتك واسمك وشارتك ورقم حسابك، وزرار للملف الشخصي.",
+    "الدخول بجوجل بقى شغال من جوه التطبيق.",
+    "شاشة الحساب: صورتك واسمك وشارتك ورقم حسابك.",
     "مفيش سكرين شوت جوه التطبيق (FLAG_SECURE)."
   ]
 }
